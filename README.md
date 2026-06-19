@@ -3,7 +3,7 @@ a **T**ransfer **Entro**py **Py**thon package for analyzing molecular dynamics s
 
 Using this package, you'll be able to construct a directional network based on molecular dynamics simulation trajectories. 
 
-<img width="1042" height="607" alt="TE_workflow" src="https://github.com/user-attachments/assets/2e5be816-1bf0-4f41-bd96-f6faaae0bb7a" />
+<img width="50%" height="50%" alt="TE_workflow" src="https://github.com/user-attachments/assets/2e5be816-1bf0-4f41-bd96-f6faaae0bb7a" />
 
 
 ### Installation:
