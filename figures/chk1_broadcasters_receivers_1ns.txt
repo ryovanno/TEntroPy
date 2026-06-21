@@ -238,7 +238,7 @@ color lightblue, segid PROA and resname VAL and resid 119 and name CA
 show spheres, segid PROA and resname TYR and resid 120 and name CA 
 color red, segid PROA and resname TYR and resid 120 and name CA 
 show spheres, segid PROA and resname LEU and resid 121 and name CA 
-color red, segid PROA and resname LEU and resid 121 and name CA 
+color salmon, segid PROA and resname LEU and resid 121 and name CA 
 show spheres, segid PROA and resname HSD and resid 122 and name CA 
 color lightblue, segid PROA and resname HSD and resid 122 and name CA 
 show spheres, segid PROA and resname GLY and resid 123 and name CA 
@@ -364,7 +364,7 @@ color blue, segid PROA and resname ALA and resid 203 and name CA
 show spheres, segid PROA and resname GLY and resid 204 and name CA 
 color red, segid PROA and resname GLY and resid 204 and name CA 
 show spheres, segid PROA and resname GLU and resid 205 and name CA 
-color lightblue, segid PROA and resname GLU and resid 205 and name CA 
+color salmon, segid PROA and resname GLU and resid 205 and name CA 
 show spheres, segid PROA and resname LEU and resid 206 and name CA 
 color salmon, segid PROA and resname LEU and resid 206 and name CA 
 show spheres, segid PROA and resname PRO and resid 207 and name CA 

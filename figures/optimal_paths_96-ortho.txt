@@ -1,0 +1,18 @@
+run cgo_arrow.py 
+set dash_gap, 0
+set dash_radius, 0.15
+set sphere_scale, 0.6
+set cartoon_transparency, 0.2
+set_color color0=[0.5,0.5,0.5]
+set_color color1=[0.741176471, 0.501960784, 0.890196078]
+set_color color2=[0.66,0.27,0.13]
+show spheres, resname ILE and resid 96 and segid PROA and name CA 
+cgo_arrow resname ILE and resid 96 and segid PROA and name CA, resname PRO and resid 133 and segid PROA and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, resname PRO and resid 133 and segid PROA and name CA 
+cgo_arrow resname PRO and resid 133 and segid PROA and name CA, resname LEU and resid 136 and segid PROA and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, resname LEU and resid 136 and segid PROA and name CA 
+cgo_arrow resname LEU and resid 136 and segid PROA and name CA, resname LYS and resid 145 and segid PROA and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, resname LYS and resid 145 and segid PROA and name CA 
+cgo_arrow resname LYS and resid 145 and segid PROA and name CA, resname SER and resid 147 and segid PROA and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, resname SER and resid 147 and segid PROA and name CA 
+hide labels

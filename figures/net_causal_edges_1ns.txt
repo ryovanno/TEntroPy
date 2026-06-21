@@ -2,515 +2,354 @@ run cgo_arrow.py
 set sphere_scale, 0.6 
 set_color color0=[0.741176471, 0.501960784, 0.890196078]
 set_color color1=[0.66,0.27,0.13]
-cgo_arrow segid PROA and resname TRP and resid 187 and name CA, segid PROA and resname TYR and resid 168 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname TRP and resid 187 and name CA or segid PROA and resname TYR and resid 168 and name CA 
-cgo_arrow segid PROA and resname SER and resid 188 and name CA, segid PROA and resname TYR and resid 168 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname SER and resid 188 and name CA 
-show spheres, segid PROA and resname TYR and resid 168 and name CA 
-cgo_arrow segid PROA and resname TYR and resid 77 and name CA, segid PROA and resname LEU and resid 78 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname TYR and resid 77 and name CA 
-show spheres, segid PROA and resname LEU and resid 78 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 33 and name CA, segid PROA and resname LEU and resid 78 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 33 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 35 and name CA, segid PROA and resname LEU and resid 78 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 35 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 34 and name CA, segid PROA and resname LEU and resid 78 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 34 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 296 and name CA, segid PROA and resname ILE and resid 135 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 296 and name CA 
-show spheres, segid PROA and resname ILE and resid 135 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 294 and name CA, segid PROA and resname ILE and resid 135 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PRO and resid 294 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 129 and name CA, segid PROA and resname SER and resid 188 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 129 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 128 and name CA, segid PROA and resname SER and resid 188 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 128 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 212 and name CA, segid PROA and resname GLN and resid 211 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 212 and name CA 
-show spheres, segid PROA and resname GLN and resid 211 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 128 and name CA, segid PROA and resname ASP and resid 185 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ASP and resid 185 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 129 and name CA, segid PROA and resname ILE and resid 192 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 192 and name CA 
-cgo_arrow segid PROA and resname ASP and resid 127 and name CA, segid PROA and resname ASP and resid 185 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ASP and resid 127 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 76 and name CA, segid PROA and resname LEU and resid 78 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 76 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 294 and name CA, segid PROA and resname LEU and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 103 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 212 and name CA, segid PROA and resname ILE and resid 215 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 215 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 128 and name CA, segid PROA and resname TYR and resid 168 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PRO and resid 130 and name CA, segid PROA and resname TYR and resid 168 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PRO and resid 130 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 292 and name CA, segid PROA and resname PRO and resid 102 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PRO and resid 292 and name CA 
-show spheres, segid PROA and resname PRO and resid 102 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 293 and name CA, segid PROA and resname LEU and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 293 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 292 and name CA, segid PROA and resname PRO and resid 100 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PRO and resid 100 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 197 and name CA, segid PROA and resname ALA and resid 194 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 197 and name CA 
-show spheres, segid PROA and resname ALA and resid 194 and name CA 
-cgo_arrow segid PROA and resname HSD and resid 295 and name CA, segid PROA and resname PHE and resid 90 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname HSD and resid 295 and name CA 
-show spheres, segid PROA and resname PHE and resid 90 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 294 and name CA, segid PROA and resname TYR and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname TYR and resid 107 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 296 and name CA, segid PROA and resname PHE and resid 90 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PRO and resid 294 and name CA, segid PROA and resname PHE and resid 90 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLN and resid 113 and name CA, segid PROA and resname LEU and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLN and resid 113 and name CA 
-show spheres, segid PROA and resname LEU and resid 111 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 197 and name CA, segid PROA and resname MET and resid 196 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname MET and resid 196 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 109 and name CA, segid PROA and resname LEU and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PHE and resid 109 and name CA 
-show spheres, segid PROA and resname LEU and resid 108 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 292 and name CA, segid PROA and resname LEU and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLN and resid 113 and name CA, segid PROA and resname LEU and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 112 and name CA 
-cgo_arrow segid PROA and resname ALA and resid 116 and name CA, segid PROA and resname LEU and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LYS and resid 60 and name CA, segid PROA and resname ILE and resid 58 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LYS and resid 60 and name CA or segid PROA and resname ILE and resid 58 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 60 and name CA, segid PROA and resname ILE and resid 56 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LYS and resid 60 and name CA 
+show spheres, segid PROA and resname ILE and resid 56 and name CA 
+cgo_arrow segid PROA and resname HSD and resid 64 and name CA, segid PROA and resname TYR and resid 120 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname HSD and resid 64 and name CA 
+show spheres, segid PROA and resname TYR and resid 120 and name CA 
+cgo_arrow segid PROA and resname MET and resid 115 and name CA, segid PROA and resname VAL and resid 118 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname MET and resid 115 and name CA 
+show spheres, segid PROA and resname VAL and resid 118 and name CA 
+cgo_arrow segid PROA and resname PRO and resid 238 and name CA, segid PROA and resname LEU and resid 241 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PRO and resid 238 and name CA 
+show spheres, segid PROA and resname LEU and resid 241 and name CA 
+cgo_arrow segid PROA and resname LEU and resid 114 and name CA, segid PROA and resname VAL and resid 118 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 114 and name CA 
+cgo_arrow segid PROA and resname GLU and resid 55 and name CA, segid PROA and resname ILE and resid 58 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLU and resid 55 and name CA 
+show spheres, segid PROA and resname ILE and resid 58 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 274 and name CA, segid PROA and resname ASN and resid 143 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LYS and resid 274 and name CA 
+show spheres, segid PROA and resname ASN and resid 143 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 270 and name CA, segid PROA and resname PRO and resid 105 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LYS and resid 270 and name CA 
+show spheres, segid PROA and resname PRO and resid 105 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 271 and name CA, segid PROA and resname PRO and resid 105 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LYS and resid 271 and name CA 
+cgo_arrow segid PROA and resname VAL and resid 67 and name CA, segid PROA and resname TYR and resid 120 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname VAL and resid 67 and name CA 
+cgo_arrow segid PROA and resname PRO and resid 230 and name CA, segid PROA and resname THR and resid 199 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PRO and resid 230 and name CA 
+show spheres, segid PROA and resname THR and resid 199 and name CA 
+cgo_arrow segid PROA and resname ILE and resid 96 and name CA, segid PROA and resname GLY and resid 204 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ILE and resid 96 and name CA 
+show spheres, segid PROA and resname GLY and resid 204 and name CA 
+cgo_arrow segid PROA and resname GLU and resid 55 and name CA, segid PROA and resname ILE and resid 56 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 151 and name CA, segid PROA and resname ARG and resid 129 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 151 and name CA 
+show spheres, segid PROA and resname ARG and resid 129 and name CA 
+cgo_arrow segid PROA and resname ALA and resid 116 and name CA, segid PROA and resname VAL and resid 118 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
 show spheres, segid PROA and resname ALA and resid 116 and name CA 
-cgo_arrow segid PROA and resname GLY and resid 176 and name CA, segid PROA and resname PRO and resid 171 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLY and resid 176 and name CA 
-show spheres, segid PROA and resname PRO and resid 171 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 128 and name CA, segid PROA and resname LEU and resid 189 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 189 and name CA 
-cgo_arrow segid PROA and resname TRP and resid 243 and name CA, segid PROA and resname PHE and resid 216 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname TRP and resid 243 and name CA 
-show spheres, segid PROA and resname PHE and resid 216 and name CA 
-cgo_arrow segid PROA and resname THR and resid 218 and name CA, segid PROA and resname ARG and resid 214 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname THR and resid 218 and name CA 
-show spheres, segid PROA and resname ARG and resid 214 and name CA 
-cgo_arrow segid PROA and resname TRP and resid 243 and name CA, segid PROA and resname PHE and resid 213 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PHE and resid 213 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 129 and name CA, segid PROA and resname TYR and resid 168 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLU and resid 195 and name CA, segid PROA and resname ILE and resid 192 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLU and resid 195 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 240 and name CA, segid PROA and resname PHE and resid 216 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PHE and resid 240 and name CA 
-cgo_arrow segid PROA and resname THR and resid 290 and name CA, segid PROA and resname PRO and resid 102 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname THR and resid 290 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 197 and name CA, segid PROA and resname GLU and resid 195 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 115 and name CA, segid PROA and resname ILE and resid 186 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 115 and name CA 
-show spheres, segid PROA and resname ILE and resid 186 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 128 and name CA, segid PROA and resname ILE and resid 192 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 275 and name CA, segid PROA and resname ARG and resid 274 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 275 and name CA 
-show spheres, segid PROA and resname ARG and resid 274 and name CA 
-cgo_arrow segid PROA and resname GLN and resid 110 and name CA, segid PROA and resname LEU and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLN and resid 110 and name CA 
-cgo_arrow segid PROA and resname ARG and resid 199 and name CA, segid PROA and resname ALA and resid 194 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ARG and resid 199 and name CA 
-cgo_arrow segid PROA and resname GLN and resid 110 and name CA, segid PROA and resname LEU and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 116 and name CA, segid PROA and resname LEU and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname SER and resid 276 and name CA, segid PROA and resname ARG and resid 274 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname SER and resid 276 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 32 and name CA, segid PROA and resname LEU and resid 78 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 32 and name CA 
-cgo_arrow segid PROA and resname GLN and resid 110 and name CA, segid PROA and resname LEU and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname THR and resid 198 and name CA, segid PROA and resname ALA and resid 194 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname THR and resid 198 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 142 and name CA, segid PROA and resname LEU and resid 134 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 142 and name CA 
-show spheres, segid PROA and resname LEU and resid 134 and name CA 
-cgo_arrow segid PROA and resname GLN and resid 113 and name CA, segid PROA and resname LEU and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname TYR and resid 19 and name CA, segid PROA and resname ALA and resid 31 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname TYR and resid 19 and name CA 
-show spheres, segid PROA and resname ALA and resid 31 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 184 and name CA, segid PROA and resname TRP and resid 187 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 184 and name CA 
-show spheres, segid PROA and resname TRP and resid 187 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 175 and name CA, segid PROA and resname GLU and resid 172 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 175 and name CA 
-show spheres, segid PROA and resname GLU and resid 172 and name CA 
-cgo_arrow segid PROA and resname ARG and resid 126 and name CA, segid PROA and resname ASP and resid 185 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ARG and resid 126 and name CA 
-cgo_arrow segid PROA and resname GLN and resid 110 and name CA, segid PROA and resname TYR and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname THR and resid 221 and name CA, segid PROA and resname PHE and resid 216 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname THR and resid 221 and name CA 
-cgo_arrow segid PROA and resname MET and resid 196 and name CA, segid PROA and resname ALA and resid 194 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname THR and resid 198 and name CA, segid PROA and resname GLU and resid 195 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname THR and resid 165 and name CA, segid PROA and resname LEU and resid 166 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname THR and resid 165 and name CA 
-show spheres, segid PROA and resname LEU and resid 166 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 70 and name CA, segid PROA and resname LEU and resid 78 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 70 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 141 and name CA, segid PROA and resname LEU and resid 134 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 141 and name CA 
-cgo_arrow segid PROA and resname SER and resid 276 and name CA, segid PROA and resname ILE and resid 275 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname SER and resid 207 and name CA, segid PROA and resname LEU and resid 166 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname SER and resid 207 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 130 and name CA, segid PROA and resname ILE and resid 192 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname MET and resid 196 and name CA, segid PROA and resname ILE and resid 192 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 197 and name CA, segid PROA and resname PHE and resid 193 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PHE and resid 193 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 291 and name CA, segid PROA and resname LEU and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 291 and name CA 
-cgo_arrow segid PROA and resname ALA and resid 183 and name CA, segid PROA and resname ARG and resid 274 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ALA and resid 183 and name CA 
-cgo_arrow segid PROA and resname SER and resid 276 and name CA, segid PROA and resname ILE and resid 186 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 112 and name CA, segid PROA and resname ILE and resid 186 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname THR and resid 290 and name CA, segid PROA and resname LEU and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 20 and name CA, segid PROA and resname ALA and resid 31 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 20 and name CA 
-cgo_arrow segid PROA and resname ASP and resid 206 and name CA, segid PROA and resname GLY and resid 205 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ASP and resid 206 and name CA 
-show spheres, segid PROA and resname GLY and resid 205 and name CA 
-cgo_arrow segid PROA and resname ALA and resid 183 and name CA, segid PROA and resname TRP and resid 187 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 212 and name CA, segid PROA and resname PRO and resid 171 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 135 and name CA, segid PROA and resname LEU and resid 134 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 277 and name CA, segid PROA and resname ILE and resid 275 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ALA and resid 277 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 112 and name CA, segid PROA and resname MET and resid 266 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname MET and resid 266 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 230 and name CA, segid PROA and resname PHE and resid 216 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 230 and name CA 
-cgo_arrow segid PROA and resname GLN and resid 131 and name CA, segid PROA and resname LEU and resid 133 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLN and resid 131 and name CA 
-show spheres, segid PROA and resname LEU and resid 133 and name CA 
-cgo_arrow segid PROA and resname GLN and resid 131 and name CA, segid PROA and resname ASN and resid 132 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ASN and resid 132 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 174 and name CA, segid PROA and resname ARG and resid 169 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 174 and name CA 
-show spheres, segid PROA and resname ARG and resid 169 and name CA 
-cgo_arrow segid PROA and resname GLY and resid 220 and name CA, segid PROA and resname PHE and resid 216 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLY and resid 220 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 175 and name CA, segid PROA and resname ILE and resid 173 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 173 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 109 and name CA, segid PROA and resname TYR and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ARG and resid 126 and name CA, segid PROA and resname LEU and resid 128 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLN and resid 287 and name CA, segid PROA and resname PHE and resid 286 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLN and resid 287 and name CA 
-show spheres, segid PROA and resname PHE and resid 286 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 30 and name CA, segid PROA and resname PHE and resid 80 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 30 and name CA 
-show spheres, segid PROA and resname PHE and resid 80 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 240 and name CA, segid PROA and resname PHE and resid 213 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PRO and resid 102 and name CA, segid PROA and resname ILE and resid 104 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 104 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 102 and name CA, segid PROA and resname LYS and resid 105 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 105 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 219 and name CA, segid PROA and resname ILE and resid 215 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 219 and name CA 
-cgo_arrow segid PROA and resname TYR and resid 19 and name CA, segid PROA and resname LEU and resid 32 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 115 and name CA, segid PROA and resname LEU and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 103 and name CA, segid PROA and resname LEU and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 277 and name CA, segid PROA and resname LEU and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 101 and name CA, segid PROA and resname ILE and resid 104 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 101 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 291 and name CA, segid PROA and resname GLN and resid 110 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLY and resid 220 and name CA, segid PROA and resname ILE and resid 215 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 212 and name CA, segid PROA and resname PHE and resid 213 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 117 and name CA, segid PROA and resname LEU and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PHE and resid 117 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 184 and name CA, segid PROA and resname ALA and resid 170 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ALA and resid 170 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 67 and name CA, segid PROA and resname LEU and resid 66 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 67 and name CA 
-show spheres, segid PROA and resname LEU and resid 66 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 102 and name CA, segid PROA and resname SER and resid 106 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname SER and resid 106 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 129 and name CA, segid PROA and resname LEU and resid 128 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 216 and name CA, segid PROA and resname ILE and resid 215 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 135 and name CA, segid PROA and resname LEU and resid 133 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 115 and name CA, segid PROA and resname ASP and resid 185 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLU and resid 195 and name CA, segid PROA and resname ALA and resid 194 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ARG and resid 199 and name CA, segid PROA and resname GLU and resid 195 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 44 and name CA, segid PROA and resname ILE and resid 49 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 44 and name CA 
-show spheres, segid PROA and resname ILE and resid 49 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 294 and name CA, segid PROA and resname GLY and resid 139 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLY and resid 139 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 275 and name CA, segid PROA and resname MET and resid 266 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname SER and resid 207 and name CA, segid PROA and resname GLN and resid 211 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 285 and name CA, segid PROA and resname LEU and resid 262 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PHE and resid 285 and name CA 
-show spheres, segid PROA and resname LEU and resid 262 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 100 and name CA, segid PROA and resname ILE and resid 104 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ASN and resid 272 and name CA, segid PROA and resname ARG and resid 274 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ASN and resid 272 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 117 and name CA, segid PROA and resname HSD and resid 60 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname HSD and resid 60 and name CA 
-cgo_arrow segid PROA and resname THR and resid 290 and name CA, segid PROA and resname SER and resid 106 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLN and resid 287 and name CA, segid PROA and resname PHE and resid 285 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname HSD and resid 121 and name CA, segid PROA and resname LEU and resid 58 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname HSD and resid 121 and name CA 
-show spheres, segid PROA and resname LEU and resid 58 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 291 and name CA, segid PROA and resname SER and resid 106 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 273 and name CA, segid PROA and resname ARG and resid 274 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 273 and name CA 
-cgo_arrow segid PROA and resname ARG and resid 126 and name CA, segid PROA and resname ASP and resid 127 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 219 and name CA, segid PROA and resname PHE and resid 216 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 101 and name CA, segid PROA and resname LYS and resid 105 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ARG and resid 274 and name CA, segid PROA and resname ALA and resid 170 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname TYR and resid 19 and name CA, segid PROA and resname VAL and resid 18 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 18 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 193 and name CA, segid PROA and resname ILE and resid 192 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 129 and name CA, segid PROA and resname ASN and resid 132 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLY and resid 43 and name CA, segid PROA and resname PRO and resid 45 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLY and resid 43 and name CA 
-show spheres, segid PROA and resname PRO and resid 45 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 155 and name CA, segid PROA and resname GLY and resid 153 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PRO and resid 155 and name CA 
-show spheres, segid PROA and resname GLY and resid 153 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 142 and name CA, segid PROA and resname LEU and resid 143 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 143 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 141 and name CA, segid PROA and resname LEU and resid 143 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 280 and name CA, segid PROA and resname LEU and resid 262 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ALA and resid 280 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 285 and name CA, segid PROA and resname GLY and resid 259 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLY and resid 259 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 35 and name CA, segid PROA and resname TYR and resid 77 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 44 and name CA, segid PROA and resname ALA and resid 48 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ALA and resid 48 and name CA 
-cgo_arrow segid PROA and resname GLY and resid 205 and name CA, segid PROA and resname TRP and resid 167 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname TRP and resid 167 and name CA 
-cgo_arrow segid PROA and resname ASP and resid 206 and name CA, segid PROA and resname GLN and resid 211 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 30 and name CA, segid PROA and resname ALA and resid 31 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 280 and name CA, segid PROA and resname ILE and resid 275 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 103 and name CA, segid PROA and resname ILE and resid 104 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 129 and name CA, segid PROA and resname LEU and resid 133 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ASN and resid 132 and name CA, segid PROA and resname LEU and resid 133 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ASP and resid 68 and name CA, segid PROA and resname LEU and resid 66 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ASP and resid 68 and name CA 
-cgo_arrow segid PROA and resname GLY and resid 176 and name CA, segid PROA and resname ILE and resid 173 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname THR and resid 198 and name CA, segid PROA and resname MET and resid 196 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 135 and name CA, segid PROA and resname TYR and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 30 and name CA, segid PROA and resname GLU and resid 81 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLU and resid 81 and name CA 
-cgo_arrow segid PROA and resname GLU and resid 42 and name CA, segid PROA and resname VAL and resid 44 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLU and resid 42 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 271 and name CA, segid PROA and resname TYR and resid 269 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PRO and resid 271 and name CA 
-show spheres, segid PROA and resname TYR and resid 269 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 105 and name CA, segid PROA and resname LEU and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PRO and resid 102 and name CA, segid PROA and resname LEU and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLY and resid 114 and name CA, segid PROA and resname LEU and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLY and resid 114 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 267 and name CA, segid PROA and resname HSD and resid 268 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 267 and name CA 
-show spheres, segid PROA and resname HSD and resid 268 and name CA 
-cgo_arrow segid PROA and resname ASP and resid 68 and name CA, segid PROA and resname VAL and resid 79 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 79 and name CA 
-cgo_arrow segid PROA and resname SER and resid 106 and name CA, segid PROA and resname LEU and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ASP and resid 127 and name CA, segid PROA and resname VAL and resid 184 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLU and resid 57 and name CA, segid PROA and resname LYS and resid 56 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLU and resid 57 and name CA 
-show spheres, segid PROA and resname LYS and resid 56 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 20 and name CA, segid PROA and resname LEU and resid 32 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname SER and resid 207 and name CA, segid PROA and resname GLU and resid 208 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLU and resid 208 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 83 and name CA, segid PROA and resname LEU and resid 134 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 83 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 212 and name CA, segid PROA and resname PHE and resid 216 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 141 and name CA, segid PROA and resname TYR and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 30 and name CA, segid PROA and resname VAL and resid 79 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 285 and name CA, segid PROA and resname LYS and resid 105 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 67 and name CA, segid PROA and resname LYS and resid 65 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 65 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 128 and name CA, segid PROA and resname LEU and resid 133 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 275 and name CA, segid PROA and resname HSD and resid 268 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ARG and resid 274 and name CA, segid PROA and resname MET and resid 266 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 194 and name CA, segid PROA and resname ILE and resid 192 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ASP and resid 206 and name CA, segid PROA and resname PRO and resid 204 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PRO and resid 204 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 286 and name CA, segid PROA and resname LEU and resid 262 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 144 and name CA, segid PROA and resname ASP and resid 145 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ALA and resid 144 and name CA 
-show spheres, segid PROA and resname ASP and resid 145 and name CA 
-cgo_arrow segid PROA and resname ARG and resid 260 and name CA, segid PROA and resname GLN and resid 265 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ARG and resid 260 and name CA 
-show spheres, segid PROA and resname GLN and resid 265 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 141 and name CA, segid PROA and resname LEU and resid 133 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 109 and name CA, segid PROA and resname LEU and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ARG and resid 200 and name CA, segid PROA and resname ALA and resid 201 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ARG and resid 200 and name CA 
-show spheres, segid PROA and resname ALA and resid 201 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 184 and name CA, segid PROA and resname ASP and resid 185 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 285 and name CA, segid PROA and resname ILE and resid 104 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 21 and name CA, segid PROA and resname VAL and resid 30 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ALA and resid 21 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 109 and name CA, segid PROA and resname LEU and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ARG and resid 126 and name CA, segid PROA and resname HSD and resid 125 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname HSD and resid 125 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 99 and name CA, segid PROA and resname ILE and resid 104 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 99 and name CA 
-cgo_arrow segid PROA and resname ALA and resid 21 and name CA, segid PROA and resname ALA and resid 31 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ASN and resid 272 and name CA, segid PROA and resname ASP and resid 270 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ASP and resid 270 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 45 and name CA, segid PROA and resname ILE and resid 49 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLN and resid 287 and name CA, segid PROA and resname LYS and resid 105 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname SER and resid 188 and name CA, segid PROA and resname CYS and resid 191 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname CYS and resid 191 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 285 and name CA, segid PROA and resname LEU and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLU and resid 208 and name CA, segid PROA and resname LEU and resid 166 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLY and resid 43 and name CA, segid PROA and resname VAL and resid 44 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname HSD and resid 125 and name CA, segid PROA and resname ASP and resid 185 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 67 and name CA, segid PROA and resname VAL and resid 79 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname HSD and resid 119 and name CA, segid PROA and resname ILE and resid 186 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname HSD and resid 119 and name CA 
-cgo_arrow segid PROA and resname SER and resid 120 and name CA, segid PROA and resname LEU and resid 115 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname SER and resid 120 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 101 and name CA, segid PROA and resname SER and resid 106 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 140 and name CA, segid PROA and resname LEU and resid 134 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ALA and resid 140 and name CA 
-cgo_arrow segid PROA and resname ALA and resid 277 and name CA, segid PROA and resname ILE and resid 186 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 103 and name CA, segid PROA and resname SER and resid 106 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 103 and name CA, segid PROA and resname TYR and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 189 and name CA, segid PROA and resname ILE and resid 186 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 141 and name CA, segid PROA and resname LEU and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 286 and name CA, segid PROA and resname ALA and resid 280 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname TYR and resid 107 and name CA, segid PROA and resname LEU and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 142 and name CA, segid PROA and resname VAL and resid 64 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 64 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 175 and name CA, segid PROA and resname LEU and resid 174 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PRO and resid 204 and name CA, segid PROA and resname TRP and resid 167 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname THR and resid 218 and name CA, segid PROA and resname PHE and resid 203 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PHE and resid 203 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 115 and name CA, segid PROA and resname LEU and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PRO and resid 171 and name CA, segid PROA and resname ARG and resid 169 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname HSD and resid 121 and name CA, segid PROA and resname ARG and resid 122 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ARG and resid 122 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 209 and name CA, segid PROA and resname GLN and resid 211 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 209 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 44 and name CA, segid PROA and resname PRO and resid 45 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 275 and name CA, segid PROA and resname GLN and resid 265 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname SER and resid 261 and name CA, segid PROA and resname GLN and resid 265 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname SER and resid 261 and name CA 
-cgo_arrow segid PROA and resname SER and resid 207 and name CA, segid PROA and resname GLY and resid 205 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 286 and name CA, segid PROA and resname LYS and resid 105 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLN and resid 113 and name CA, segid PROA and resname HSD and resid 60 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PRO and resid 284 and name CA, segid PROA and resname LEU and resid 262 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PRO and resid 284 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 164 and name CA, segid PROA and resname THR and resid 165 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 164 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 286 and name CA, segid PROA and resname LEU and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 141 and name CA, segid PROA and resname ASN and resid 62 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ASN and resid 62 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 117 and name CA, segid PROA and resname GLY and resid 114 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 103 and name CA, segid PROA and resname LYS and resid 105 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 279 and name CA, segid PROA and resname ILE and resid 275 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ALA and resid 279 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 10 and name CA, segid PROA and resname ALA and resid 31 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ILE and resid 10 and name CA 
-cgo_arrow segid PROA and resname ILE and resid 135 and name CA, segid PROA and resname LEU and resid 87 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 87 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 17 and name CA, segid PROA and resname VAL and resid 18 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 17 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 273 and name CA, segid PROA and resname ASP and resid 270 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 286 and name CA, segid PROA and resname PHE and resid 109 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 20 and name CA, segid PROA and resname PHE and resid 82 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname PHE and resid 82 and name CA 
-cgo_arrow segid PROA and resname ALA and resid 277 and name CA, segid PROA and resname ALA and resid 279 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 286 and name CA, segid PROA and resname LEU and resid 281 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 281 and name CA 
-cgo_arrow segid PROA and resname ASN and resid 272 and name CA, segid PROA and resname LYS and resid 273 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 156 and name CA, segid PROA and resname VAL and resid 154 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 156 and name CA 
-show spheres, segid PROA and resname VAL and resid 154 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 129 and name CA, segid PROA and resname PRO and resid 130 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname HSD and resid 71 and name CA, segid PROA and resname TYR and resid 77 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname HSD and resid 71 and name CA 
-cgo_arrow segid PROA and resname PRO and resid 130 and name CA, segid PROA and resname LEU and resid 133 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 291 and name CA, segid PROA and resname VAL and resid 289 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 289 and name CA 
-cgo_arrow segid PROA and resname ALA and resid 116 and name CA, segid PROA and resname GLY and resid 114 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname SER and resid 53 and name CA, segid PROA and resname LEU and resid 55 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname SER and resid 53 and name CA 
-show spheres, segid PROA and resname LEU and resid 55 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 129 and name CA, segid PROA and resname ASP and resid 127 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ASP and resid 185 and name CA, segid PROA and resname ILE and resid 186 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PRO and resid 284 and name CA, segid PROA and resname HSD and resid 283 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname HSD and resid 283 and name CA 
-cgo_arrow segid PROA and resname THR and resid 41 and name CA, segid PROA and resname PRO and resid 45 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname THR and resid 41 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 83 and name CA, segid PROA and resname VAL and resid 64 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 29 and name CA, segid PROA and resname VAL and resid 30 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 29 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 101 and name CA, segid PROA and resname LEU and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLU and resid 208 and name CA, segid PROA and resname GLN and resid 211 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname SER and resid 207 and name CA, segid PROA and resname ILE and resid 209 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 140 and name CA, segid PROA and resname TYR and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname MET and resid 233 and name CA, segid PROA and resname SER and resid 232 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname MET and resid 233 and name CA 
-show spheres, segid PROA and resname SER and resid 232 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 54 and name CA, segid PROA and resname LEU and resid 55 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LEU and resid 54 and name CA 
-cgo_arrow segid PROA and resname SER and resid 264 and name CA, segid PROA and resname GLN and resid 265 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname SER and resid 264 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 82 and name CA, segid PROA and resname ALA and resid 31 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PRO and resid 100 and name CA, segid PROA and resname LEU and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLY and resid 114 and name CA, segid PROA and resname LEU and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname HSD and resid 161 and name CA, segid PROA and resname GLU and resid 162 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname HSD and resid 161 and name CA 
-show spheres, segid PROA and resname GLU and resid 162 and name CA 
-cgo_arrow segid PROA and resname ALA and resid 277 and name CA, segid PROA and resname ALA and resid 280 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname TYR and resid 159 and name CA, segid PROA and resname PRO and resid 155 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname TYR and resid 159 and name CA 
-cgo_arrow segid PROA and resname GLN and resid 287 and name CA, segid PROA and resname PRO and resid 284 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 20 and name CA, segid PROA and resname VAL and resid 18 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 82 and name CA, segid PROA and resname GLU and resid 81 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 285 and name CA, segid PROA and resname HSD and resid 283 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 33 and name CA, segid PROA and resname TYR and resid 77 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 174 and name CA, segid PROA and resname GLU and resid 172 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 112 and name CA, segid PROA and resname LEU and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 285 and name CA, segid PROA and resname PHE and resid 193 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 90 and name CA, segid PROA and resname LEU and resid 87 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 184 and name CA, segid PROA and resname ARG and resid 274 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 89 and name CA, segid PROA and resname LEU and resid 87 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 89 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 216 and name CA, segid PROA and resname PRO and resid 171 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PRO and resid 204 and name CA, segid PROA and resname PHE and resid 203 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname TRP and resid 227 and name CA, segid PROA and resname PRO and resid 171 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname TRP and resid 227 and name CA 
-cgo_arrow segid PROA and resname VAL and resid 44 and name CA, segid PROA and resname ALA and resid 151 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname ALA and resid 151 and name CA 
-cgo_arrow segid PROA and resname LYS and resid 34 and name CA, segid PROA and resname TYR and resid 77 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 29 and name CA, segid PROA and resname PHE and resid 82 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 225 and name CA, segid PROA and resname TRP and resid 227 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 225 and name CA 
-cgo_arrow segid PROA and resname MET and resid 196 and name CA, segid PROA and resname PHE and resid 193 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 82 and name CA, segid PROA and resname PHE and resid 80 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 203 and name CA, segid PROA and resname TRP and resid 167 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname THR and resid 290 and name CA, segid PROA and resname VAL and resid 289 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 173 and name CA, segid PROA and resname GLU and resid 172 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 277 and name CA, segid PROA and resname LEU and resid 281 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname HSD and resid 161 and name CA, segid PROA and resname VAL and resid 163 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 163 and name CA 
-cgo_arrow segid PROA and resname PHE and resid 286 and name CA, segid PROA and resname LEU and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LEU and resid 83 and name CA, segid PROA and resname ALA and resid 31 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 30 and name CA, segid PROA and resname LEU and resid 32 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 277 and name CA, segid PROA and resname SER and resid 276 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname SER and resid 94 and name CA, segid PROA and resname PHE and resid 90 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname SER and resid 94 and name CA 
-cgo_arrow segid PROA and resname ALA and resid 31 and name CA, segid PROA and resname LEU and resid 78 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 21 and name CA, segid PROA and resname LEU and resid 32 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 117 and name CA, segid PROA and resname LEU and resid 58 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ILE and resid 173 and name CA, segid PROA and resname PRO and resid 171 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname SER and resid 94 and name CA, segid PROA and resname MET and resid 91 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname MET and resid 91 and name CA 
-cgo_arrow segid PROA and resname ARG and resid 126 and name CA, segid PROA and resname VAL and resid 184 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ARG and resid 199 and name CA, segid PROA and resname MET and resid 196 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLY and resid 11 and name CA, segid PROA and resname VAL and resid 18 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLY and resid 11 and name CA 
-cgo_arrow segid PROA and resname ALA and resid 140 and name CA, segid PROA and resname LYS and resid 142 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname LYS and resid 75 and name CA, segid PROA and resname TYR and resid 77 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname LYS and resid 75 and name CA 
-cgo_arrow segid PROA and resname GLU and resid 81 and name CA, segid PROA and resname PHE and resid 80 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ASP and resid 127 and name CA, segid PROA and resname ASN and resid 132 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 7 and name CA, segid PROA and resname LEU and resid 32 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname VAL and resid 7 and name CA 
-cgo_arrow segid PROA and resname TRP and resid 187 and name CA, segid PROA and resname ALA and resid 170 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname VAL and resid 289 and name CA, segid PROA and resname PRO and resid 102 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname GLU and resid 57 and name CA, segid PROA and resname LEU and resid 58 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname PHE and resid 213 and name CA, segid PROA and resname GLN and resid 211 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname THR and resid 160 and name CA, segid PROA and resname GLU and resid 162 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname THR and resid 160 and name CA 
-cgo_arrow segid PROA and resname GLU and resid 257 and name CA, segid PROA and resname GLY and resid 259 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-show spheres, segid PROA and resname GLU and resid 257 and name CA 
-cgo_arrow segid PROA and resname LEU and resid 67 and name CA, segid PROA and resname PHE and resid 80 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
-cgo_arrow segid PROA and resname ALA and resid 280 and name CA, segid PROA and resname LEU and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ARG and resid 275 and name CA, segid PROA and resname ASN and resid 143 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ARG and resid 275 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 275 and name CA, segid PROA and resname ILE and resid 100 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ILE and resid 100 and name CA 
+cgo_arrow segid PROA and resname GLN and resid 113 and name CA, segid PROA and resname VAL and resid 118 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLN and resid 113 and name CA 
+cgo_arrow segid PROA and resname ILE and resid 96 and name CA, segid PROA and resname ASP and resid 94 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASP and resid 94 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 270 and name CA, segid PROA and resname ASP and resid 106 and name CA, color=color1, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASP and resid 106 and name CA 
+cgo_arrow segid PROA and resname ILE and resid 96 and name CA, segid PROA and resname PRO and resid 133 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PRO and resid 133 and name CA 
+cgo_arrow segid PROA and resname VAL and resid 67 and name CA, segid PROA and resname ILE and resid 146 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ILE and resid 146 and name CA 
+cgo_arrow segid PROA and resname LEU and resid 202 and name CA, segid PROA and resname MET and resid 201 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 202 and name CA 
+show spheres, segid PROA and resname MET and resid 201 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 270 and name CA, segid PROA and resname ARG and resid 109 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ARG and resid 109 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 270 and name CA, segid PROA and resname GLU and resid 104 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLU and resid 104 and name CA 
+cgo_arrow segid PROA and resname GLY and resid 150 and name CA, segid PROA and resname PHE and resid 149 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLY and resid 150 and name CA 
+show spheres, segid PROA and resname PHE and resid 149 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 95 and name CA, segid PROA and resname ASP and resid 94 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ARG and resid 95 and name CA 
+cgo_arrow segid PROA and resname PHE and resid 155 and name CA, segid PROA and resname ARG and resid 156 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PHE and resid 155 and name CA 
+show spheres, segid PROA and resname ARG and resid 156 and name CA 
+cgo_arrow segid PROA and resname GLY and resid 117 and name CA, segid PROA and resname VAL and resid 118 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLY and resid 117 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 95 and name CA, segid PROA and resname ASP and resid 106 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LYS and resid 274 and name CA, segid PROA and resname ARG and resid 109 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ILE and resid 96 and name CA, segid PROA and resname MET and resid 102 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname MET and resid 102 and name CA 
+cgo_arrow segid PROA and resname TYR and resid 265 and name CA, segid PROA and resname MET and resid 115 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname TYR and resid 265 and name CA 
+cgo_arrow segid PROA and resname ASN and resid 66 and name CA, segid PROA and resname ILE and resid 146 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASN and resid 66 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 95 and name CA, segid PROA and resname LEU and resid 138 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 138 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 95 and name CA, segid PROA and resname PHE and resid 110 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PHE and resid 110 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 95 and name CA, segid PROA and resname PHE and resid 93 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PHE and resid 93 and name CA 
+cgo_arrow segid PROA and resname GLU and resid 97 and name CA, segid PROA and resname GLY and resid 204 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLU and resid 97 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 145 and name CA, segid PROA and resname ILE and resid 146 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LYS and resid 145 and name CA 
+cgo_arrow segid PROA and resname ASN and resid 59 and name CA, segid PROA and resname ILE and resid 58 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASN and resid 59 and name CA 
+cgo_arrow segid PROA and resname PRO and resid 98 and name CA, segid PROA and resname GLY and resid 204 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PRO and resid 98 and name CA 
+cgo_arrow segid PROA and resname LEU and resid 144 and name CA, segid PROA and resname ILE and resid 146 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 144 and name CA 
+cgo_arrow segid PROA and resname GLY and resid 89 and name CA, segid PROA and resname GLY and resid 90 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLY and resid 89 and name CA 
+show spheres, segid PROA and resname GLY and resid 90 and name CA 
+cgo_arrow segid PROA and resname GLY and resid 117 and name CA, segid PROA and resname TYR and resid 120 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLY and resid 150 and name CA, segid PROA and resname LEU and resid 151 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname TYR and resid 265 and name CA, segid PROA and resname HSD and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname HSD and resid 112 and name CA 
+cgo_arrow segid PROA and resname ILE and resid 96 and name CA, segid PROA and resname PHE and resid 93 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASP and resid 99 and name CA, segid PROA and resname GLU and resid 205 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASP and resid 99 and name CA 
+show spheres, segid PROA and resname GLU and resid 205 and name CA 
+cgo_arrow segid PROA and resname VAL and resid 119 and name CA, segid PROA and resname VAL and resid 118 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname VAL and resid 119 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 95 and name CA, segid PROA and resname GLU and resid 91 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLU and resid 91 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 275 and name CA, segid PROA and resname GLU and resid 97 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASN and resid 143 and name CA, segid PROA and resname LEU and resid 137 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 137 and name CA 
+cgo_arrow segid PROA and resname LEU and resid 144 and name CA, segid PROA and resname LYS and resid 145 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ALA and resid 200 and name CA, segid PROA and resname THR and resid 199 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ALA and resid 200 and name CA 
+cgo_arrow segid PROA and resname GLU and resid 104 and name CA, segid PROA and resname GLN and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLN and resid 108 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 43 and name CA, segid PROA and resname ASP and resid 41 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LYS and resid 43 and name CA 
+show spheres, segid PROA and resname ASP and resid 41 and name CA 
+cgo_arrow segid PROA and resname ALA and resid 237 and name CA, segid PROA and resname LEU and resid 241 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ALA and resid 237 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 270 and name CA, segid PROA and resname ASP and resid 142 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASP and resid 142 and name CA 
+cgo_arrow segid PROA and resname ILE and resid 256 and name CA, segid PROA and resname VAL and resid 118 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ILE and resid 256 and name CA 
+cgo_arrow segid PROA and resname ALA and resid 203 and name CA, segid PROA and resname MET and resid 201 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ALA and resid 203 and name CA 
+cgo_arrow segid PROA and resname ASN and resid 143 and name CA, segid PROA and resname LEU and resid 138 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASN and resid 143 and name CA, segid PROA and resname LYS and resid 145 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname TYR and resid 265 and name CA, segid PROA and resname PHE and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PHE and resid 111 and name CA 
+cgo_arrow segid PROA and resname TYR and resid 265 and name CA, segid PROA and resname ALA and resid 116 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 144 and name CA, segid PROA and resname LEU and resid 114 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ILE and resid 96 and name CA, segid PROA and resname GLY and resid 101 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLY and resid 101 and name CA 
+cgo_arrow segid PROA and resname GLY and resid 89 and name CA, segid PROA and resname LEU and resid 138 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname SER and resid 88 and name CA, segid PROA and resname LEU and resid 138 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname SER and resid 88 and name CA 
+cgo_arrow segid PROA and resname GLN and resid 108 and name CA, segid PROA and resname PHE and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 62 and name CA, segid PROA and resname ILE and resid 58 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 62 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 95 and name CA, segid PROA and resname LEU and resid 92 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 92 and name CA 
+cgo_arrow segid PROA and resname ASP and resid 99 and name CA, segid PROA and resname GLY and resid 204 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 84 and name CA, segid PROA and resname TYR and resid 71 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 84 and name CA 
+show spheres, segid PROA and resname TYR and resid 71 and name CA 
+cgo_arrow segid PROA and resname GLU and resid 205 and name CA, segid PROA and resname THR and resid 199 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASP and resid 142 and name CA, segid PROA and resname LEU and resid 138 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ILE and resid 96 and name CA, segid PROA and resname LEU and resid 92 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ALA and resid 203 and name CA, segid PROA and resname GLY and resid 204 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 144 and name CA, segid PROA and resname LEU and resid 138 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PHE and resid 83 and name CA, segid PROA and resname TYR and resid 71 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PHE and resid 83 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 274 and name CA, segid PROA and resname ARG and resid 141 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ARG and resid 141 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 69 and name CA, segid PROA and resname TYR and resid 71 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LYS and resid 69 and name CA 
+cgo_arrow segid PROA and resname GLY and resid 89 and name CA, segid PROA and resname CYS and resid 87 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname CYS and resid 87 and name CA 
+cgo_arrow segid PROA and resname ALA and resid 203 and name CA, segid PROA and resname GLU and resid 205 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 144 and name CA, segid PROA and resname LEU and resid 137 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PRO and resid 105 and name CA, segid PROA and resname ALA and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ALA and resid 107 and name CA 
+cgo_arrow segid PROA and resname PRO and resid 105 and name CA, segid PROA and resname ARG and resid 109 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLN and resid 108 and name CA, segid PROA and resname GLN and resid 113 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLY and resid 89 and name CA, segid PROA and resname GLU and resid 91 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLY and resid 101 and name CA, segid PROA and resname GLY and resid 204 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLY and resid 117 and name CA, segid PROA and resname ILE and resid 146 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ALA and resid 2 and name CA, segid PROA and resname ARG and resid 74 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ALA and resid 2 and name CA 
+show spheres, segid PROA and resname ARG and resid 74 and name CA 
+cgo_arrow segid PROA and resname PRO and resid 105 and name CA, segid PROA and resname GLN and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname MET and resid 115 and name CA, segid PROA and resname TYR and resid 120 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname VAL and resid 68 and name CA, segid PROA and resname ILE and resid 146 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname VAL and resid 68 and name CA 
+cgo_arrow segid PROA and resname GLU and resid 7 and name CA, segid PROA and resname TRP and resid 9 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLU and resid 7 and name CA 
+show spheres, segid PROA and resname TRP and resid 9 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 270 and name CA, segid PROA and resname LEU and resid 269 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 269 and name CA 
+cgo_arrow segid PROA and resname PRO and resid 268 and name CA, segid PROA and resname LEU and resid 269 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PRO and resid 268 and name CA 
+cgo_arrow segid PROA and resname GLU and resid 104 and name CA, segid PROA and resname ASP and resid 106 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 144 and name CA, segid PROA and resname PHE and resid 110 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLY and resid 101 and name CA, segid PROA and resname ILE and resid 100 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LYS and resid 267 and name CA, segid PROA and resname ALA and resid 237 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LYS and resid 267 and name CA 
+cgo_arrow segid PROA and resname GLY and resid 204 and name CA, segid PROA and resname MET and resid 201 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASP and resid 99 and name CA, segid PROA and resname ILE and resid 100 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname VAL and resid 68 and name CA, segid PROA and resname ASP and resid 148 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASP and resid 148 and name CA 
+cgo_arrow segid PROA and resname ASN and resid 143 and name CA, segid PROA and resname PHE and resid 110 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLY and resid 101 and name CA, segid PROA and resname PRO and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PRO and resid 103 and name CA 
+cgo_arrow segid PROA and resname PRO and resid 268 and name CA, segid PROA and resname GLN and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ALA and resid 116 and name CA, segid PROA and resname TYR and resid 120 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname SER and resid 88 and name CA, segid PROA and resname TYR and resid 86 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname TYR and resid 86 and name CA 
+cgo_arrow segid PROA and resname ALA and resid 203 and name CA, segid PROA and resname ILE and resid 234 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ILE and resid 234 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 145 and name CA, segid PROA and resname SER and resid 147 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname SER and resid 147 and name CA 
+cgo_arrow segid PROA and resname SER and resid 88 and name CA, segid PROA and resname GLY and resid 90 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASN and resid 143 and name CA, segid PROA and resname LEU and resid 144 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASP and resid 142 and name CA, segid PROA and resname ARG and resid 109 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLU and resid 104 and name CA, segid PROA and resname PRO and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname TYR and resid 265 and name CA, segid PROA and resname ILE and resid 259 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ILE and resid 259 and name CA 
+cgo_arrow segid PROA and resname GLU and resid 104 and name CA, segid PROA and resname ARG and resid 109 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ALA and resid 203 and name CA, segid PROA and resname PRO and resid 230 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ILE and resid 96 and name CA, segid PROA and resname PRO and resid 98 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLY and resid 101 and name CA, segid PROA and resname MET and resid 201 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PRO and resid 105 and name CA, segid PROA and resname ASP and resid 106 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname VAL and resid 3 and name CA, segid PROA and resname ARG and resid 74 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname VAL and resid 3 and name CA 
+cgo_arrow segid PROA and resname LEU and resid 114 and name CA, segid PROA and resname VAL and resid 119 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 144 and name CA, segid PROA and resname LEU and resid 92 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLU and resid 104 and name CA, segid PROA and resname ALA and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLU and resid 104 and name CA, segid PROA and resname LEU and resid 202 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASP and resid 142 and name CA, segid PROA and resname PHE and resid 110 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASP and resid 142 and name CA, segid PROA and resname ASP and resid 106 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASP and resid 235 and name CA, segid PROA and resname ALA and resid 240 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASP and resid 235 and name CA 
+show spheres, segid PROA and resname ALA and resid 240 and name CA 
+cgo_arrow segid PROA and resname ALA and resid 203 and name CA, segid PROA and resname LEU and resid 202 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PRO and resid 268 and name CA, segid PROA and resname LYS and resid 267 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PHE and resid 110 and name CA, segid PROA and resname MET and resid 115 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLU and resid 205 and name CA, segid PROA and resname LEU and resid 206 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 206 and name CA 
+cgo_arrow segid PROA and resname GLY and resid 123 and name CA, segid PROA and resname VAL and resid 118 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLY and resid 123 and name CA 
+cgo_arrow segid PROA and resname CYS and resid 87 and name CA, segid PROA and resname GLY and resid 90 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLU and resid 97 and name CA, segid PROA and resname ILE and resid 100 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PRO and resid 268 and name CA, segid PROA and resname ASN and resid 266 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASN and resid 266 and name CA 
+cgo_arrow segid PROA and resname TYR and resid 265 and name CA, segid PROA and resname GLN and resid 108 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PRO and resid 98 and name CA, segid PROA and resname ILE and resid 100 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLU and resid 85 and name CA, segid PROA and resname TYR and resid 71 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLU and resid 85 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 95 and name CA, segid PROA and resname MET and resid 102 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PRO and resid 103 and name CA, segid PROA and resname ALA and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PRO and resid 105 and name CA, segid PROA and resname PRO and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASN and resid 143 and name CA, segid PROA and resname ARG and resid 109 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname MET and resid 102 and name CA, segid PROA and resname MET and resid 201 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname CYS and resid 87 and name CA, segid PROA and resname TYR and resid 86 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname CYS and resid 87 and name CA, segid PROA and resname GLU and resid 85 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname MET and resid 102 and name CA, segid PROA and resname ILE and resid 100 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname TYR and resid 120 and name CA, segid PROA and resname LEU and resid 121 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 121 and name CA 
+cgo_arrow segid PROA and resname ALA and resid 36 and name CA, segid PROA and resname VAL and resid 37 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ALA and resid 36 and name CA 
+show spheres, segid PROA and resname VAL and resid 37 and name CA 
+cgo_arrow segid PROA and resname CYS and resid 87 and name CA, segid PROA and resname LEU and resid 138 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLN and resid 108 and name CA, segid PROA and resname ARG and resid 109 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ALA and resid 26 and name CA, segid PROA and resname LEU and resid 25 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ALA and resid 26 and name CA 
+show spheres, segid PROA and resname LEU and resid 25 and name CA 
+cgo_arrow segid PROA and resname SER and resid 88 and name CA, segid PROA and resname CYS and resid 87 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASP and resid 142 and name CA, segid PROA and resname GLN and resid 113 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ILE and resid 96 and name CA, segid PROA and resname GLU and resid 97 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 144 and name CA, segid PROA and resname ASN and resid 66 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLY and resid 89 and name CA, segid PROA and resname SER and resid 88 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLN and resid 108 and name CA, segid PROA and resname PHE and resid 110 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ALA and resid 237 and name CA, segid PROA and resname PRO and resid 238 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASP and resid 47 and name CA, segid PROA and resname ASP and resid 41 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASP and resid 47 and name CA 
+cgo_arrow segid PROA and resname ASN and resid 143 and name CA, segid PROA and resname ARG and resid 141 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PRO and resid 4 and name CA, segid PROA and resname ARG and resid 74 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PRO and resid 4 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 109 and name CA, segid PROA and resname PHE and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname VAL and resid 23 and name CA, segid PROA and resname VAL and resid 37 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname VAL and resid 23 and name CA 
+cgo_arrow segid PROA and resname TRP and resid 231 and name CA, segid PROA and resname LEU and resid 239 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname TRP and resid 231 and name CA 
+show spheres, segid PROA and resname LEU and resid 239 and name CA 
+cgo_arrow segid PROA and resname MET and resid 42 and name CA, segid PROA and resname ASP and resid 41 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname MET and resid 42 and name CA 
+cgo_arrow segid PROA and resname GLU and resid 97 and name CA, segid PROA and resname MET and resid 102 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname CYS and resid 87 and name CA, segid PROA and resname LEU and resid 137 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 137 and name CA, segid PROA and resname GLU and resid 134 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLU and resid 134 and name CA 
+cgo_arrow segid PROA and resname LEU and resid 137 and name CA, segid PROA and resname ILE and resid 146 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname VAL and resid 6 and name CA, segid PROA and resname TRP and resid 9 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname VAL and resid 6 and name CA 
+cgo_arrow segid PROA and resname HSD and resid 112 and name CA, segid PROA and resname PHE and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname MET and resid 102 and name CA, segid PROA and resname LEU and resid 92 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 137 and name CA, segid PROA and resname SER and resid 147 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLN and resid 108 and name CA, segid PROA and resname HSD and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ARG and resid 109 and name CA, segid PROA and resname HSD and resid 112 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ARG and resid 109 and name CA, segid PROA and resname LEU and resid 114 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 11 and name CA, segid PROA and resname LEU and resid 25 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 11 and name CA 
+cgo_arrow segid PROA and resname MET and resid 102 and name CA, segid PROA and resname PRO and resid 103 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname VAL and resid 68 and name CA, segid PROA and resname VAL and resid 67 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLU and resid 134 and name CA, segid PROA and resname LEU and resid 136 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 136 and name CA 
+cgo_arrow segid PROA and resname ALA and resid 107 and name CA, segid PROA and resname PHE and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname VAL and resid 6 and name CA, segid PROA and resname PHE and resid 83 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLU and resid 91 and name CA, segid PROA and resname LEU and resid 136 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLN and resid 108 and name CA, segid PROA and resname ALA and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LEU and resid 136 and name CA, segid PROA and resname ILE and resid 146 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASP and resid 94 and name CA, segid PROA and resname GLU and resid 91 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASN and resid 78 and name CA, segid PROA and resname ILE and resid 79 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASN and resid 78 and name CA 
+show spheres, segid PROA and resname ILE and resid 79 and name CA 
+cgo_arrow segid PROA and resname VAL and resid 12 and name CA, segid PROA and resname LEU and resid 25 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname VAL and resid 12 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 109 and name CA, segid PROA and resname GLN and resid 113 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname MET and resid 102 and name CA, segid PROA and resname ALA and resid 107 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASN and resid 63 and name CA, segid PROA and resname TYR and resid 120 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASN and resid 63 and name CA 
+cgo_arrow segid PROA and resname ASP and resid 142 and name CA, segid PROA and resname LEU and resid 144 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname CYS and resid 87 and name CA, segid PROA and resname LYS and resid 145 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLY and resid 204 and name CA, segid PROA and resname THR and resid 199 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ARG and resid 141 and name CA, segid PROA and resname ASP and resid 139 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASP and resid 139 and name CA 
+cgo_arrow segid PROA and resname LYS and resid 38 and name CA, segid PROA and resname VAL and resid 40 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LYS and resid 38 and name CA 
+show spheres, segid PROA and resname VAL and resid 40 and name CA 
+cgo_arrow segid PROA and resname ASP and resid 94 and name CA, segid PROA and resname PHE and resid 93 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname LYS and resid 271 and name CA, segid PROA and resname LEU and resid 269 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ASN and resid 165 and name CA, segid PROA and resname LEU and resid 164 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ASN and resid 165 and name CA 
+show spheres, segid PROA and resname LEU and resid 164 and name CA 
+cgo_arrow segid PROA and resname GLN and resid 113 and name CA, segid PROA and resname PHE and resid 111 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname MET and resid 61 and name CA, segid PROA and resname ILE and resid 58 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname MET and resid 61 and name CA 
+cgo_arrow segid PROA and resname PHE and resid 70 and name CA, segid PROA and resname TYR and resid 71 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PHE and resid 70 and name CA 
+cgo_arrow segid PROA and resname ASP and resid 47 and name CA, segid PROA and resname GLY and resid 21 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname GLY and resid 21 and name CA 
+cgo_arrow segid PROA and resname ARG and resid 44 and name CA, segid PROA and resname ASP and resid 41 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname ARG and resid 44 and name CA 
+cgo_arrow segid PROA and resname TYR and resid 86 and name CA, segid PROA and resname VAL and resid 35 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname VAL and resid 35 and name CA 
+cgo_arrow segid PROA and resname VAL and resid 68 and name CA, segid PROA and resname LYS and resid 145 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLN and resid 108 and name CA, segid PROA and resname ASP and resid 106 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname ILE and resid 56 and name CA, segid PROA and resname HSD and resid 73 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname HSD and resid 73 and name CA 
+cgo_arrow segid PROA and resname LEU and resid 171 and name CA, segid PROA and resname PRO and resid 172 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname LEU and resid 171 and name CA 
+show spheres, segid PROA and resname PRO and resid 172 and name CA 
+cgo_arrow segid PROA and resname ASN and resid 143 and name CA, segid PROA and resname ASP and resid 139 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname GLY and resid 123 and name CA, segid PROA and resname LEU and resid 121 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+cgo_arrow segid PROA and resname PHE and resid 5 and name CA, segid PROA and resname VAL and resid 35 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
+show spheres, segid PROA and resname PHE and resid 5 and name CA 
+cgo_arrow segid PROA and resname TRP and resid 9 and name CA, segid PROA and resname TYR and resid 71 and name CA, color=color0, radius=0.20, hradius=1, hlength=2, gap=0.6 
