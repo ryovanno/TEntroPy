@@ -10,6 +10,7 @@ from IPython.display import clear_output
 import warnings
 import pickle
 from MDAnalysis.core.universe import Universe
+from concurrent.futures import ProcessPoolExecutor, as_completed
 
 def get_nodes_mapped_to_atomsels(traj, contact_mat, numNodes, nodesel='name CA'):
     '''   
@@ -152,7 +153,7 @@ def get_binned_timeseries(numNodes, all_nodes_fluctuations, bins, binsize):
         all_nodes_fluctuations_binned.append(node_fluctuations_binned)
     return all_nodes_fluctuations_binned
 
-@njit
+@njit(cache=True)
 def get_probabilities(X, Y, triples, pairs, uniq,tau):
     '''    
     Compute probabilities required for the TE calculation
@@ -210,7 +211,7 @@ def get_probabilities(X, Y, triples, pairs, uniq,tau):
 
     return p_triple, p_x_forward, p_x_y, p_x
 
-@njit
+@njit(cache=True)
 def get_transfer_entropy(triples, pairs, uniq, triple_probs, x_forward_probs, x_y_probs, x_probs):
     '''    
     Compute transfer entropy
@@ -262,7 +263,7 @@ def get_transfer_entropy(triples, pairs, uniq, triple_probs, x_forward_probs, x_
 
     return TE
 
-@njit
+@njit(cache=True)
 def get_TE_shuffled(N,X,Y,triples, pairs, uniq, tau, seed):
     '''    
     Compute shuffled transfer entropy
@@ -302,7 +303,7 @@ def get_TE_shuffled(N,X,Y,triples, pairs, uniq, tau, seed):
 
     return TE_shuffled
 
-@njit
+@njit(cache=True)
 def get_maximal_TE(pairs, uniq, x_forward_probs, x_probs):
     '''    
     Compute maximal transfer entropy or entropy rate
@@ -340,8 +341,8 @@ def get_maximal_TE(pairs, uniq, x_forward_probs, x_probs):
             max_TE += - p_x_forward*np.log2(p_x_forward/p_x)
     return max_TE
 
-@njit
-def get_normalized_TE(X, Y, triples, pairs, uniq, tau, N, seed):    
+@njit(cache=True)
+def get_normalized_TE(X, Y, triples, pairs, uniq, tau, N, seed):
     '''    
     Compute the normalized transfer entropy and all the components it comprises
     
@@ -444,10 +445,48 @@ def compute_TE_edge_values(nbins, X, Y, tau, N, seed):
 
     return normalized_TE_yx, normalized_TE_xy, TE_eff_yx, TE_eff_xy, TE_yx, TE_xy, maximal_TE_x, maximal_TE_y, TE_shuffled_yx, TE_shuffled_xy                
 
-def construct_causal_network(numNodes, contact_pairs, all_nodes_fluctuations_binned, tau, N_shuff, seed, nbins, all_vals=True):
-    '''    
+def _add_pair_to_causal_graphs(G_causal, G_causal_net, pair, norm_TE_21, norm_TE_12, TE_eff_21, TE_eff_12, TE_21, TE_12, maximal_TE_1, maximal_TE_2, TE_shuffled_21, TE_shuffled_12, all_vals):
+    '''
+    Populate G_causal and G_causal_net with the TE values computed for a single contact pair.
+    '''
+
+    #populate the causal graph with forward and reverse TE edgeweights
+    G_causal.add_weighted_edges_from([(pair[0],pair[1],norm_TE_12),(pair[1],pair[0],norm_TE_21)])
+
+    if all_vals==True:
+        #Add other attributes to the G_causal object
+        G_causal[pair[0]][pair[1]][0]['TE_eff'], G_causal[pair[0]][pair[1]][0]['TE'], G_causal[pair[0]][pair[1]][0]['maximal_TE'], G_causal[pair[0]][pair[1]][0]['TE_shuff'] = TE_eff_12, TE_12, maximal_TE_2, TE_shuffled_12
+        G_causal[pair[1]][pair[0]][0]['TE_eff'], G_causal[pair[1]][pair[0]][0]['TE'], G_causal[pair[1]][pair[0]][0]['maximal_TE'], G_causal[pair[1]][pair[0]][0]['TE_shuff'] = TE_eff_21, TE_21, maximal_TE_1, TE_shuffled_21
+
+    #populate net causal graph with net edge values
+    if norm_TE_12 - norm_TE_21 > 0:
+        G_causal_net.add_weighted_edges_from([(pair[0],pair[1],norm_TE_12-norm_TE_21)])
+    elif norm_TE_21 - norm_TE_12 > 0:
+        G_causal_net.add_weighted_edges_from([(pair[1],pair[0],norm_TE_21-norm_TE_12)])
+    else:
+        G_causal_net.add_weighted_edges_from([(pair[1],pair[0],0)])
+
+def _compute_pair_TE_task(task):
+    '''
+    Worker-process entry point used by construct_causal_network when n_jobs != 1.
+
+    Must be a top-level (picklable) function so it can be shipped to worker
+    processes by ProcessPoolExecutor.
+
+    Args:
+        task (tuple): (pair, node1_timeseries, node2_timeseries, tau, N_shuff, seed, nbins)
+
+    Returns:
+        tuple: (pair, norm_TE_21, norm_TE_12, TE_eff_21, TE_eff_12, TE_21, TE_12, maximal_TE_1, maximal_TE_2, TE_shuffled_21, TE_shuffled_12)
+    '''
+    pair, node1_timeseries, node2_timeseries, tau, N_shuff, seed, nbins = task
+    edge_vals = compute_TE_edge_values(nbins, node1_timeseries, node2_timeseries, tau, N_shuff, seed)
+    return (pair,) + edge_vals
+
+def construct_causal_network(numNodes, contact_pairs, all_nodes_fluctuations_binned, tau, N_shuff, seed, nbins, all_vals=True, n_jobs=1):
+    '''
     Generate causal network by computing normalized transfer entropy for each pair of contacting nodes
-    
+
     Args:
         numNodes (int):
             number of nodes in network
@@ -461,54 +500,72 @@ def construct_causal_network(numNodes, contact_pairs, all_nodes_fluctuations_bin
             number of times to reshuffle timeseries Y
         seed (int):
             random seed for generating shuffled timeseries
-        nbins (int): 
+        nbins (int):
             number of bins
-        
+
         Optional:
-        all_vals (bool): 
+        all_vals (bool):
             whether to save all components of the normalized transfer entropy to the NetworkX graph object
             default is True
-            
+        n_jobs (int):
+            number of worker processes used to compute per-pair TE values.
+            default is 1 (serial). Set to -1 to use all available CPU cores, 
+            or to any integer > 1 to use that many worker processes.
+
     Returns:
         G_causal (obj): bidirectional NetworkX graph object with the normalized forward and reverse TE for each pair of contacting nodes
-        G_causal_net (obj): NetworkX graph object with one edge between each pair of contacting nodes representing the net causal normalized TE between them 
+        G_causal_net (obj): NetworkX graph object with one edge between each pair of contacting nodes representing the net causal normalized TE between them
     '''
-    
+
     #Initialize NetworkX graph objects
     G_causal = nx.MultiDiGraph() #initialize TE weighted MultiDiGraph object
-    G_causal.add_nodes_from(np.arange(0,numNodes)) 
+    G_causal.add_nodes_from(np.arange(0,numNodes))
 
     G_causal_net = nx.MultiDiGraph()
-    G_causal_net.add_nodes_from(np.arange(0,numNodes)) 
+    G_causal_net.add_nodes_from(np.arange(0,numNodes))
 
-    #Get TE values for each edge        
-    p=0
-    for pair in contact_pairs:
+    if n_jobs is None:
+        n_jobs = 1
 
-        node1_timeseries=np.asarray(all_nodes_fluctuations_binned[pair[0]])
-        node2_timeseries=np.asarray(all_nodes_fluctuations_binned[pair[1]])
+    if n_jobs == 1:
+        #Get TE values for each edge
+        p=0
+        for pair in contact_pairs:
 
-        norm_TE_21, norm_TE_12, TE_eff_21, TE_eff_12, TE_21, TE_12, maximal_TE_1, maximal_TE_2, TE_shuffled_21, TE_shuffled_12 = compute_TE_edge_values(nbins, node1_timeseries, node2_timeseries, tau, N_shuff, seed)
+            node1_timeseries=np.asarray(all_nodes_fluctuations_binned[pair[0]])
+            node2_timeseries=np.asarray(all_nodes_fluctuations_binned[pair[1]])
 
-        #populate the causal graph with forward and reverse TE edgeweights
-        G_causal.add_weighted_edges_from([(pair[0],pair[1],norm_TE_12),(pair[1],pair[0],norm_TE_21)])
-        
-        if all_vals==True:
-            #Add other attributes to the G_causal object
-            G_causal[pair[0]][pair[1]][0]['TE_eff'], G_causal[pair[0]][pair[1]][0]['TE'], G_causal[pair[0]][pair[1]][0]['maximal_TE'], G_causal[pair[0]][pair[1]][0]['TE_shuff'] = TE_eff_12, TE_12, maximal_TE_2, TE_shuffled_12
-            G_causal[pair[1]][pair[0]][0]['TE_eff'], G_causal[pair[1]][pair[0]][0]['TE'], G_causal[pair[1]][pair[0]][0]['maximal_TE'], G_causal[pair[1]][pair[0]][0]['TE_shuff'] = TE_eff_21, TE_21, maximal_TE_1, TE_shuffled_21
+            edge_vals = compute_TE_edge_values(nbins, node1_timeseries, node2_timeseries, tau, N_shuff, seed)
+            _add_pair_to_causal_graphs(G_causal, G_causal_net, pair, *edge_vals, all_vals=all_vals)
+            p+=1
 
-        #populate net causal graph with net edge values
-        if norm_TE_12 - norm_TE_21 > 0: 
-            G_causal_net.add_weighted_edges_from([(pair[0],pair[1],norm_TE_12-norm_TE_21)])
-        elif norm_TE_21 - norm_TE_12 > 0:
-            G_causal_net.add_weighted_edges_from([(pair[1],pair[0],norm_TE_21-norm_TE_12)])
-        else:
-            G_causal_net.add_weighted_edges_from([(pair[1],pair[0],0)])
-        p+=1
-        
-        clear_output(wait=True)        
-        print('Current Progress:',np.round((p/len(contact_pairs))*100,2),"%")
+            clear_output(wait=True)
+            print('Current Progress:',np.round((p/len(contact_pairs))*100,2),"%")
+
+    else:
+        tasks = [
+            (pair,
+             np.asarray(all_nodes_fluctuations_binned[pair[0]]),
+             np.asarray(all_nodes_fluctuations_binned[pair[1]]),
+             tau, N_shuff, seed, nbins)
+            for pair in contact_pairs
+        ]
+
+        max_workers = None if n_jobs in (-1, 0) else n_jobs
+        results = {}
+        with ProcessPoolExecutor(max_workers=max_workers) as executor:
+            futures = [executor.submit(_compute_pair_TE_task, task) for task in tasks]
+            p = 0
+            for future in as_completed(futures):
+                pair_result = future.result()
+                results[pair_result[0]] = pair_result[1:]
+                p += 1
+
+                clear_output(wait=True)
+                print('Current Progress:',np.round((p/len(contact_pairs))*100,2),"%")
+
+        for pair in contact_pairs:
+            _add_pair_to_causal_graphs(G_causal, G_causal_net, pair, *results[pair], all_vals=all_vals)
 
     return G_causal, G_causal_net
 
