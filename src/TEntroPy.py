@@ -194,19 +194,19 @@ def get_probabilities(X, Y, triples, pairs, uniq,tau):
             for b in range(0,len(pairs)):
                 if x_forward_vals[0] == pairs[b][0] and x_forward_vals[1]==pairs[b][1]:
                     x_forward_counts[b]+=1   
-        x_y_vals = np.array([X[n], Y[n]])
-        x_vals = X[n]
-        for b in range(0,len(pairs)):           
-            if x_y_vals[0] == pairs[b][0] and x_y_vals[1]==pairs[b][1]:
-                x_y_counts[b]+=1
-        for b in range(0,len(uniq)):
-            if x_vals == uniq[b]:
-                x_counts[b]+=1
+            x_y_vals = np.array([X[n], Y[n]])
+            x_vals = X[n]
+            for b in range(0,len(pairs)):           
+                if x_y_vals[0] == pairs[b][0] and x_y_vals[1]==pairs[b][1]:
+                    x_y_counts[b]+=1
+            for b in range(0,len(uniq)):
+                if x_vals == uniq[b]:
+                    x_counts[b]+=1
 
     p_triple = triple_counts/(len(X)-tau)
     p_x_forward = x_forward_counts/(len(X)-tau)
-    p_x_y = x_y_counts/len(X)
-    p_x = x_counts/len(X)
+    p_x_y = x_y_counts/(len(X)-tau)
+    p_x = x_counts/(len(X)-tau)
 
     return p_triple, p_x_forward, p_x_y, p_x
 
@@ -387,12 +387,12 @@ def get_normalized_TE(X, Y, triples, pairs, uniq, tau, N, seed):
     if maximal_TE <= TE and maximal_TE==0:
         TE_eff=0
         normalized_TE=0        
-    elif maximal_TE < tol or TE_eff < tol:
+    elif maximal_TE < tol:
         TE_eff=0
         maximal_TE=0
         normalized_TE=0
-    elif TE_eff < 0:
-        TE_eff=0
+    elif TE_eff < tol:
+        TE_eff = 0
         normalized_TE=0
     else:
         normalized_TE = TE_eff/maximal_TE
@@ -819,7 +819,7 @@ def get_top_MI_edges(G_MI, map_nodes_to_atomsels, frac_max=0.2, filename='3clpro
         n1=MI_sorted_edges[edge_index][0]
         n2=MI_sorted_edges[edge_index][1]
 
-        if net_te_sorted_edges[edge_index][2].get('weight') > frac_max*net_te_sorted_edges[0][2].get('weight'): #if edge weight is greater than half the maximum value net_te_sorted_edges[0][2].get('weight')
+        if MI_sorted_edges[edge_index][2].get('weight') > frac_max*MI_sorted_edges[0][2].get('weight'): #if edge weight is greater than half the maximum value net_te_sorted_edges[0][2].get('weight')
             pymolfile.write('cgo_arrow %s, %s, color=%s, radius=0.20, hradius=1, hlength=2, gap=0.6 \n'%(map_nodes_to_atomsels[n1],map_nodes_to_atomsels[n2], arrow_color))
             #This reduces the number of lines of pymol code, so it'll run more quickly
             if n1 not in uniq_nodes:
