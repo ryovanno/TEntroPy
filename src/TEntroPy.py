@@ -153,112 +153,79 @@ def get_binned_timeseries(numNodes, all_nodes_fluctuations, bins, binsize):
     return all_nodes_fluctuations_binned
 
 @njit
-def get_probabilities(X, Y, triples, pairs, uniq,tau):
-    '''    
-    Compute probabilities required for the TE calculation
-    
-    Args:
-        X (ndarray obj):
-            timeseries X containing binned fluctuations
-        Y (ndarray obj):
-            timeseries Y containing binned fluctuations
-        triples (ndarray obj): 
-            all possible combinations of binned values at X_t+tau, X_t, and Y_t
-        pairs (ndarray obj): 
-            all possible combinations of pairs of binned values at (X_t+tau, X_t) and (X_t, Y_t)
-        uniq (ndarray obj):
-            all possible bin values
-        tau (int):
-            time lag
-            
-    Returns:
-        p_triple (ndarray obj): probability bin sets for timseries configurations (X_t+tau, X_t, Y_t) 
-        p_x_forward (ndarray obj): probability of bin pairs for timseries pairs (X_t+tau, X_t)
-        p_x_y (ndarray obj): probability of bin pairs for timeseries pairs (X_t, Y_t)
-        p_x (ndarray obj): probability of each bin value for timeseries X    
-    '''
-    
-    #initializes counters
-    triple_counts = np.zeros(len(triples)) # x_n+1, x_n, and y_n
-    x_forward_counts = np.zeros(len(pairs)) # x_n+1, x_n
-    x_y_counts = np.zeros(len(pairs)) # x_n, y_n
-    x_counts = np.zeros(len(uniq))
+def get_probabilities(X, Y, triples, pairs, uniq, tau):
+    """
+    Compute empirical probabilities using direct
+    integer indexing of discrete states.
 
-    for n in range(0,len(X)):
-        if n<len(X)-tau:
-            trip_vals = np.array([X[n+tau], X[n], Y[n]])
-            x_forward_vals = np.array([X[n+tau], X[n]])
-            for b in range(0,len(triples)):
-                if trip_vals[0]==triples[b][0] and trip_vals[1]==triples[b][1] and trip_vals[2]==triples[b][2]:
-                    triple_counts[b]+=1
-            for b in range(0,len(pairs)):
-                if x_forward_vals[0] == pairs[b][0] and x_forward_vals[1]==pairs[b][1]:
-                    x_forward_counts[b]+=1   
-            x_y_vals = np.array([X[n], Y[n]])
-            x_vals = X[n]
-            for b in range(0,len(pairs)):           
-                if x_y_vals[0] == pairs[b][0] and x_y_vals[1]==pairs[b][1]:
-                    x_y_counts[b]+=1
-            for b in range(0,len(uniq)):
-                if x_vals == uniq[b]:
-                    x_counts[b]+=1
+    State ordering: (X_future, X_present, Y_present).
+    """
+    B = len(uniq)
+    T = len(X) - tau
 
-    p_triple = triple_counts/(len(X)-tau)
-    p_x_forward = x_forward_counts/(len(X)-tau)
-    p_x_y = x_y_counts/(len(X)-tau)
-    p_x = x_counts/(len(X)-tau)
+    if tau < 1 or T <= 0 or len(X) != len(Y):
+        raise ValueError("Invalid trajectory length or lag")
 
-    return p_triple, p_x_forward, p_x_y, p_x
+    triple_counts = np.zeros(B**3)
+    x_forward_counts = np.zeros(B**2)
+    x_y_counts = np.zeros(B**2)
+    x_counts = np.zeros(B)
+
+    for t in range(T):
+        a = int(X[t + tau])
+        b = int(X[t])
+        c = int(Y[t])
+
+        if (a < 0 or a >= B or
+            b < 0 or b >= B or
+            c < 0 or c >= B):
+            raise ValueError("Invalid discrete state")
+
+        triple_counts[a * B**2 + b * B + c] += 1
+        x_forward_counts[a * B + b] += 1
+        x_y_counts[b * B + c] += 1
+        x_counts[b] += 1
+
+    return (
+        triple_counts / T,
+        x_forward_counts / T,
+        x_y_counts / T,
+        x_counts / T
+    )
 
 @njit
-def get_transfer_entropy(triples, pairs, uniq, triple_probs, x_forward_probs, x_y_probs, x_probs):
-    '''    
-    Compute transfer entropy
-    
-    Args:
-        triples (ndarray obj): 
-            all possible combinations of binned values at X_t+tau, X_t, and Y_t
-        pairs (ndarray obj): 
-            all possible combinations of pairs of binned values at (X_t+tau, X_t) and (X_t, Y_t)
-        uniq (ndarray obj):
-            all possible bin values
-        triple_probs (ndarray obj): 
-            probability bin sets for timseries configurations (X_t+tau, X_t, Y_t) 
-        x_forward_probs (ndarray obj): 
-            probability of bin pairs for timseries pairs (X_t+tau, X_t)
-        x_y_probs (ndarray obj): 
-            probability of bin pairs for timeseries pairs (X_t, Y_t)
-        x_probs (ndarray obj): 
-            probability of each bin value for timeseries X   
-        
-    Returns:
-        float: transfer entropy 
-    '''
-    
-    TE = 0
-    for i in range(0, len(triples)): # sum over all states of x_n+1, x_n, and y_n
-        xn1, xn, yn = int(triples[i][0]), int(triples[i][1]), int(triples[i][2])
-        p_triple = triple_probs[i]
+def get_transfer_entropy(
+    triples, pairs, uniq,
+    triple_probs, x_forward_probs,
+    x_y_probs, x_probs
+):
+    """
+    Compute transfer entropy using direct marginal
+    indexing and skipping unoccupied joint states.
 
-        j1=np.where(pairs[:,0]==xn1)[0]
-        j2=np.where(pairs[:,1]==xn)[0]
-        for indx in j1:
-            if indx in j2:
-                j=indx
-        p_x_forward = x_forward_probs[j]
+    Returns transfer entropy from Y to X.
+    """
+    B = len(uniq)
+    TE = 0.0
 
-        k1 = np.where(pairs[:,0]==xn)[0]
-        k2 = np.where(pairs[:,1]==yn)[0]
-        for indx in k1:
-            if indx in k2:
-                k=indx        
-        p_x_y = x_y_probs[k]
+    for i in range(len(triple_probs)):
+        p = triple_probs[i]
 
-        l = np.where(uniq==xn)[0][0]
-        p_x = x_probs[l]
+        if p == 0:
+            continue
 
-        if p_triple!=0 and p_x_forward!=0 and p_x_y!=0 and p_x!=0:
-            TE += p_triple*np.log2((p_triple*p_x)/(p_x_y*p_x_forward))
+        a = i // (B * B)
+        b = (i // B) % B
+        c = i % B
+
+        p_forward = x_forward_probs[a * B + b]
+        p_xy = x_y_probs[b * B + c]
+        p_x = x_probs[b]
+
+        if p_forward > 0 and p_xy > 0 and p_x > 0:
+            TE += p * np.log2(
+                (p * p_x) / (p_xy * p_forward)
+            )
 
     return TE
 
@@ -304,40 +271,29 @@ def get_TE_shuffled(N,X,Y,triples, pairs, uniq, tau, seed):
 
 @njit
 def get_maximal_TE(pairs, uniq, x_forward_probs, x_probs):
-    '''    
-    Compute maximal transfer entropy or entropy rate
-    
-    Args:
-        pairs (ndarray obj): 
-            all possible combinations of pairs of binned values at (X_t+tau, X_t) and (X_t, Y_t)
-        uniq (ndarray obj):
-            all possible bin values
-        x_forward_probs (ndarray obj): 
-            probability of bin pairs for timseries pairs (X_t+tau, X_t)
-        x_probs (ndarray obj): 
-            probability of each bin value for timeseries X   
-        
-    Returns:
-        float: maximal transfer entropy 
-    '''
-    
-    max_TE = 0
-    for i in range(0,len(pairs)):
-        xn1, xn = int(pairs[i][0]), int(pairs[i][1])
+    """
+    Compute conditional target entropy using direct
+    marginal indexing.
 
-        j1=np.where(pairs[:,0]==xn1)[0]
-        j2=np.where(pairs[:,1]==xn)[0]
-        for indx in j1:
-            if indx in j2:
-                j=indx
-        p_x_forward = x_forward_probs[j]
+    H(X_future | X_present).
+    """
+    B = len(uniq)
+    max_TE = 0.0
 
+    for i in range(len(x_forward_probs)):
+        p_forward = x_forward_probs[i]
 
-        l = np.where(uniq==xn)[0][0]
-        p_x = x_probs[l]        
+        if p_forward == 0:
+            continue
 
-        if p_x_forward!=0 and p_x != 0:
-            max_TE += - p_x_forward*np.log2(p_x_forward/p_x)
+        b = i % B
+        p_x = x_probs[b]
+
+        if p_x > 0:
+            max_TE -= p_forward * np.log2(
+                p_forward / p_x
+            )
+
     return max_TE
 
 @njit
