@@ -112,4 +112,3 @@ Git remote if it is not already configured.
         --lags 1 \
         --surrogates 1 \
         --repeats 3
-
